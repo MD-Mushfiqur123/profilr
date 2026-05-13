@@ -1,0 +1,26 @@
+{
+  "name": "profilr",
+  "version": "1.0.0",
+  "description": "Generate a beautiful GitHub profile README in seconds. Stats, languages, blogs, social links, and more.",
+  "type": "module",
+  "bin": {
+    "profilr": "dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "conf": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": ["github", "profile", "readme", "generator", "cli"]
+}
